@@ -6,7 +6,7 @@
  },
  "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
  "criadoEm": "2026-11-14T16:35:08.592Z",
- "atualizadoEm": "2026-12-03T11:44:26.601Z",
+ "atualizadoEm": "2026-12-04T18:07:14.330Z",
  "copiasLidas": [
   "20240211093757",
   "20240623131728",
@@ -26,6 +26,7 @@
   "20250113201327",
   "20250311201827",
   "20250312163547",
+  "20250313235203",
   "20250322131215",
   "20250323154703",
   "20250329162234",
@@ -42,10 +43,12 @@
   "20250610123057",
   "20250709113156",
   "20250716152557",
+  "20250716201303",
   "20250731003709",
   "20250817003158",
   "20250826050022",
   "20250902133022",
+  "20251002213158",
   "20251003064206",
   "20251004053848",
   "20251006205210",
@@ -62,6 +65,7 @@
   "20251013001951",
   "20251014185743",
   "20251018034841",
+  "20251023195505",
   "20251025004339",
   "20251026070425",
   "20251027130146",
@@ -80,6 +84,7 @@
   "20251118121253",
   "20251118140446",
   "20251203130518",
+  "20260204235658",
   "20260206100207",
   "20260307225525",
   "20260308084221",
@@ -99,7 +104,7 @@
   "20260909083034",
   "20261004180129"
  ],
- "copiasRestantes": 0,
+ "copiasRestantes": 15,
  "comparador": {
   "nome": "Celular Samsung Galaxy S24 Ultra 5G 256GB 12 GB",
   "url": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
@@ -395,6 +400,13 @@
    "link": "https://web.archive.org/web/20250312163547/https://www.amazon.com.br/gp/product/B0CQD9VK7X?th=1&linkCode=sl1&tag=tudonapromo00-20&linkId=18203c5a80d27997105278bde68a0904&language=pt_BR&ref_=as_li_ss_tl"
   },
   {
+   "data": "2025-03-13T23:52:03Z",
+   "precoCentavos": 599899,
+   "precoDeCentavos": null,
+   "fonte": "arquivo",
+   "link": "https://web.archive.org/web/20250313235203/https://www.amazon.com.br/gp/product/B0CQD9VK7X?th=1&linkCode=sl1&tag=fastechoferta-20&linkId=812da677e929919ababf814ccf21b19a&language=pt_BR&ref_=as_li_ss_tl"
+  },
+  {
    "data": "2025-03-23T15:47:03Z",
    "precoCentavos": 530911,
    "precoDeCentavos": 669900,
@@ -472,6 +484,13 @@
    "link": "https://web.archive.org/web/20250716152557/https://www.amazon.com.br/dp/B0CQD9VK7X/ref=cm_sw_r_as_gl_apa_gl_i_dl_9RR0WHPENV0VVXFQZNRF"
   },
   {
+   "data": "2025-07-16T20:13:03Z",
+   "precoCentavos": 549900,
+   "precoDeCentavos": 599889,
+   "fonte": "arquivo",
+   "link": "https://web.archive.org/web/20250716201303/https://www.amazon.com.br/gp/product/B0CQD9VK7X?smid=A1ZZFT5FULY4LN&th=1&linkCode=sl1&tag=oloucoportech-20&linkId=26295a5c3a85c4f8112eb2cc91c2942b&language=pt_BR&ref_=as_li_ss_tl"
+  },
+  {
    "data": "2025-07-31T00:37:09Z",
    "precoCentavos": 599900,
    "precoDeCentavos": null,
@@ -491,6 +510,13 @@
    "precoDeCentavos": null,
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20250902133022/https://www.amazon.com.br/dp/B0CQD9VK7X?th=1&linkCode=sl1&tag=pedro24-20&linkId=73ebb4f6fb39d036d7b0b1b1aaf88817&language=pt_BR&ref_=as_li_ss_tl"
+  },
+  {
+   "data": "2025-10-02T21:31:58Z",
+   "precoCentavos": 549900,
+   "precoDeCentavos": null,
+   "fonte": "arquivo",
+   "link": "https://web.archive.org/web/20251002213158/https://www.amazon.com.br/gp/product/B0CQD9VK7X?smid=A1ZZFT5FULY4LN&th=1&linkCode=sl1&tag=teuquiz01-20&linkId=a134592c424a4a4ec363f0b633e2b16f&language=pt_BR&ref_=as_li_ss_tl"
   },
   {
    "data": "2025-10-03T06:42:06Z",
@@ -554,6 +580,13 @@
    "precoDeCentavos": null,
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20251018034841/https://www.amazon.com.br/dp/B0CQD9VK7X/?_encoding=UTF8&pd_rd_i=B0CQD9VK7X&ref_=sbx_be_s_sparkle_ssd_img&qid=1760706541&pd_rd_w=XB2Uq&content-id=amzn1.sym.97bb21c1-846d-434e-a5a5-3855317efaef%3Aamzn1.sym.97bb21c1-846d-434e-a5a5-3855317efaef&pf_rd_p=97bb21c1-846d-434e-a5a5-3855317efaef&pf_rd_r=FH9785YZC04SPZTJ2PAB&pd_rd_wg=TskzC&pd_rd_r=fda55fa0-ccfd-4235-a4e2-59c87b02f211&pd_rd_plhdr=t"
+  },
+  {
+   "data": "2025-10-23T19:55:05Z",
+   "precoCentavos": 479898,
+   "precoDeCentavos": null,
+   "fonte": "arquivo",
+   "link": "https://web.archive.org/web/20251023195505/https://www.amazon.com.br/gp/product/B0CQD9VK7X?smid=A1ZZFT5FULY4LN&th=1&linkCode=sl1&tag=bsc036-20&linkId=8a94c386efda6b75f64c68d0e2e6458a&language=pt_BR&ref_=as_li_ss_tl"
   },
   {
    "data": "2025-10-25T00:43:39Z",
@@ -747,6 +780,13 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20251212160611/https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
    "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-02-04T23:56:58Z",
+   "precoCentavos": 539910,
+   "precoDeCentavos": 999900,
+   "fonte": "arquivo",
+   "link": "https://web.archive.org/web/20260204235658/https://www.amazon.com.br/gp/product/B0CQD9VK7X?ascsubtag=srctok-0b345261364b6016&btn_ref=srctok-6751a8af509e3cb7&linkCode=sl1&tag=mhistorias-20&linkId=a0a18a36f990924affe7e05a3ca5c11c&language=pt_BR&ref_=as_li_ss_tl"
   },
   {
    "data": "2026-02-11T03:35:40Z",
@@ -1394,10 +1434,33 @@
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
    "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-04T18:07:15.503Z",
+   "precoCentavos": 539900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
+   "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-04T18:07:15.503Z",
+   "precoCentavos": 539900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
+   "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-04T18:07:15.503Z",
+   "precoCentavos": 914275,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
   }
  ],
  "resumo": {
-  "quantidade": 95,
+  "quantidade": 101,
   "menor": {
    "data": "2026-07-19T06:42:40Z",
    "precoCentavos": 411916,
@@ -1412,15 +1475,15 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20240211093757/https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
-  "mediaCentavos": 555329,
+  "mediaCentavos": 558317,
   "atual": {
-   "data": "2026-12-03T11:44:28.527Z",
-   "precoCentavos": 914344,
+   "data": "2026-12-04T18:07:15.503Z",
+   "precoCentavos": 914275,
    "precoDeCentavos": null,
    "fonte": "loja",
-   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
   },
   "primeiraData": "2024-02-11T09:37:57Z",
-  "veredito": "O último preço está 65% acima da média; o menor já visto foi R$ 4.119,16."
+  "veredito": "O último preço está 64% acima da média; o menor já visto foi R$ 4.119,16."
  }
 }
