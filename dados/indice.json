@@ -1,24 +1,24 @@
 {
- "atualizadoEm": "2026-12-04T18:09:43.228Z",
+ "atualizadoEm": "2026-12-05T18:10:08.449Z",
  "produtos": [
   {
    "loja": "amazon",
    "id": "B0DSY93451",
    "url": "https://www.amazon.com.br/dp/B0DSY93451",
    "titulo": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Azul",
-   "atualizadoEm": "2026-12-04T18:08:12.491Z",
-   "quantidade": 111,
+   "atualizadoEm": "2026-12-05T18:08:57.425Z",
+   "quantidade": 115,
    "lojas": 7,
-   "ultimoPrecoCentavos": 479880,
-   "menorPrecoCentavos": 461990
+   "ultimoPrecoCentavos": 455886,
+   "menorPrecoCentavos": 455886
   },
   {
    "loja": "amazon",
    "id": "B0F8PP7VMS",
    "url": "https://www.amazon.com.br/dp/B0F8PP7VMS",
    "titulo": "Samsung Galaxy S25 Edge 5G, 512GB, 12GB, Câmera 200MP",
-   "atualizadoEm": "2026-12-04T18:09:00.327Z",
-   "quantidade": 73,
+   "atualizadoEm": "2026-12-05T18:09:30.947Z",
+   "quantidade": 76,
    "lojas": 7,
    "ultimoPrecoCentavos": 666556,
    "menorPrecoCentavos": 386555
@@ -28,8 +28,8 @@
    "id": "B0CQD9VK7X",
    "url": "https://www.amazon.com.br/dp/B0CQD9VK7X",
    "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
-   "atualizadoEm": "2026-12-04T18:07:14.330Z",
-   "quantidade": 179,
+   "atualizadoEm": "2026-12-05T18:08:33.367Z",
+   "quantidade": 182,
    "lojas": 7,
    "ultimoPrecoCentavos": 914275,
    "menorPrecoCentavos": 411916
