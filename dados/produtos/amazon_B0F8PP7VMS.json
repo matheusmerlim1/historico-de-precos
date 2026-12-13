@@ -6,7 +6,7 @@
  },
  "titulo": "Samsung Galaxy S25 Edge 5G, 512GB, 12GB, Câmera 200MP",
  "criadoEm": "2026-11-14T20:11:47.764Z",
- "atualizadoEm": "2026-12-12T02:36:24.075Z",
+ "atualizadoEm": "2026-12-13T01:18:34.872Z",
  "copiasLidas": [
   "20250630123842",
   "20250831112637",
@@ -743,10 +743,32 @@
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb"
+  },
+  {
+   "data": "2026-12-13T01:18:36.386Z",
+   "precoCentavos": 643784,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0F8PP7VMS"
+  },
+  {
+   "data": "2026-12-13T01:18:36.694Z",
+   "precoCentavos": 427410,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb",
+   "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-13T01:18:36.694Z",
+   "precoCentavos": 442800,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb"
   }
  ],
  "resumo": {
-  "quantidade": 44,
+  "quantidade": 46,
   "menor": {
    "data": "2026-10-09T15:29:59Z",
    "precoCentavos": 386555,
@@ -761,9 +783,9 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20250809134736/https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb?_lc=88&searchterm=s25"
   },
-  "mediaCentavos": 469797,
+  "mediaCentavos": 472992,
   "atual": {
-   "data": "2026-12-12T02:36:26.006Z",
+   "data": "2026-12-13T01:18:36.694Z",
    "precoCentavos": 442800,
    "precoDeCentavos": null,
    "fonte": "loja",
