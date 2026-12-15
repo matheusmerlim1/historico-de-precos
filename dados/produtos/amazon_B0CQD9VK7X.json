@@ -6,7 +6,7 @@
  },
  "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
  "criadoEm": "2026-11-14T16:35:08.592Z",
- "atualizadoEm": "2026-12-14T01:05:11.864Z",
+ "atualizadoEm": "2026-12-15T06:47:48.271Z",
  "copiasLidas": [
   "20240211093757",
   "20240623131728",
@@ -1697,10 +1697,17 @@
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+  },
+  {
+   "data": "2026-12-15T06:47:50.152Z",
+   "precoCentavos": 913995,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
   }
  ],
  "resumo": {
-  "quantidade": 117,
+  "quantidade": 118,
   "menor": {
    "data": "2026-07-19T06:42:40Z",
    "precoCentavos": 411916,
@@ -1715,9 +1722,9 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20240211093757/https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
-  "mediaCentavos": 584742,
+  "mediaCentavos": 587532,
   "atual": {
-   "data": "2026-12-14T01:05:13.758Z",
+   "data": "2026-12-15T06:47:50.152Z",
    "precoCentavos": 913995,
    "precoDeCentavos": null,
    "fonte": "loja",
