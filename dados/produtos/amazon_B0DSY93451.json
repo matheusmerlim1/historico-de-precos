@@ -6,7 +6,7 @@
  },
  "titulo": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Azul",
  "criadoEm": "2026-11-14T16:42:03.695Z",
- "atualizadoEm": "2026-12-16T19:31:09.160Z",
+ "atualizadoEm": "2026-12-17T15:53:28.849Z",
  "copiasLidas": [
   "20250218214447",
   "20250716171527",
@@ -1196,10 +1196,25 @@
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
    "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-17T15:53:29.245Z",
+   "precoCentavos": 544990,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
+  },
+  {
+   "data": "2026-12-17T15:53:29.245Z",
+   "precoCentavos": 589860,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
+   "loja": "KaBuM!"
   }
  ],
  "resumo": {
-  "quantidade": 75,
+  "quantidade": 76,
   "menor": {
    "data": "2026-12-05T18:09:00.273Z",
    "precoCentavos": 455886,
@@ -1214,15 +1229,15 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20250207082746/https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
   },
-  "mediaCentavos": 601570,
+  "mediaCentavos": 600826,
   "atual": {
-   "data": "2026-12-16T19:31:15.033Z",
-   "precoCentavos": 521990,
+   "data": "2026-12-17T15:53:29.245Z",
+   "precoCentavos": 544990,
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
   },
   "primeiraData": "2025-02-07T08:27:46Z",
-  "veredito": "O último preço está 13% abaixo da média e 15% acima do menor já visto (R$ 4.558,86)."
+  "veredito": "O último preço está 9% abaixo da média e 20% acima do menor já visto (R$ 4.558,86)."
  }
 }
