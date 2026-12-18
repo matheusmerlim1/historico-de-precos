@@ -6,7 +6,7 @@
  },
  "titulo": "Samsung Galaxy S25 Edge 5G, 512GB, 12GB, Câmera 200MP",
  "criadoEm": "2026-11-14T20:11:47.764Z",
- "atualizadoEm": "2026-12-17T15:54:08.259Z",
+ "atualizadoEm": "2026-12-18T15:51:13.801Z",
  "copiasLidas": [
   "20250630123842",
   "20250831112637",
@@ -850,6 +850,14 @@
   },
   {
    "data": "2026-12-17T15:54:09.848Z",
+   "precoCentavos": 1169820,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb",
+   "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-18T15:51:14.497Z",
    "precoCentavos": 1169820,
    "precoDeCentavos": null,
    "fonte": "loja",
