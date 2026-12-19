@@ -6,7 +6,7 @@
  },
  "titulo": "Samsung Galaxy S25 Edge 5G, 512GB, 12GB, Câmera 200MP",
  "criadoEm": "2026-11-14T20:11:47.764Z",
- "atualizadoEm": "2026-12-18T15:51:13.801Z",
+ "atualizadoEm": "2026-12-19T15:04:20.495Z",
  "copiasLidas": [
   "20250630123842",
   "20250831112637",
@@ -863,10 +863,33 @@
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb",
    "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-19T15:04:20.922Z",
+   "precoCentavos": 427405,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb",
+   "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-19T15:04:20.922Z",
+   "precoCentavos": 427410,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb",
+   "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-19T15:04:20.922Z",
+   "precoCentavos": 442800,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb"
   }
  ],
  "resumo": {
-  "quantidade": 52,
+  "quantidade": 53,
   "menor": {
    "data": "2026-10-09T15:29:59Z",
    "precoCentavos": 386555,
@@ -881,15 +904,15 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20250809134736/https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb?_lc=88&searchterm=s25"
   },
-  "mediaCentavos": 493211,
+  "mediaCentavos": 492260,
   "atual": {
-   "data": "2026-12-17T15:54:09.848Z",
-   "precoCentavos": 799990,
+   "data": "2026-12-19T15:04:20.922Z",
+   "precoCentavos": 442800,
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-edge-512gb-12-gb"
   },
   "primeiraData": "2025-08-09T13:47:36Z",
-  "veredito": "O último preço está 62% acima da média; o menor já visto foi R$ 3.865,55."
+  "veredito": "O último preço está 10% abaixo da média e 15% acima do menor já visto (R$ 3.865,55)."
  }
 }
