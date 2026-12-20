@@ -6,7 +6,7 @@
  },
  "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
  "criadoEm": "2026-11-14T16:35:08.592Z",
- "atualizadoEm": "2026-12-19T15:02:56.733Z",
+ "atualizadoEm": "2026-12-20T15:17:53.322Z",
  "copiasLidas": [
   "20240211093757",
   "20240623131728",
@@ -109,7 +109,7 @@
   "20260909083034",
   "20261004180129"
  ],
- "copiasRestantes": 59,
+ "copiasRestantes": 0,
  "comparador": {
   "nome": "Celular Samsung Galaxy S24 Ultra 5G 256GB 12 GB",
   "url": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
@@ -1811,10 +1811,33 @@
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
+  },
+  {
+   "data": "2026-12-20T15:17:55.112Z",
+   "precoCentavos": 913925,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+  },
+  {
+   "data": "2026-12-20T15:17:56.341Z",
+   "precoCentavos": 539900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
+   "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-20T15:17:56.341Z",
+   "precoCentavos": 539900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
+   "loja": "KaBuM!"
   }
  ],
  "resumo": {
-  "quantidade": 123,
+  "quantidade": 124,
   "menor": {
    "data": "2026-07-19T06:42:40Z",
    "precoCentavos": 411916,
@@ -1829,15 +1852,15 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20240211093757/https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
-  "mediaCentavos": 593142,
+  "mediaCentavos": 595729,
   "atual": {
-   "data": "2026-12-19T15:02:58.082Z",
-   "precoCentavos": 913995,
+   "data": "2026-12-20T15:17:55.112Z",
+   "precoCentavos": 913925,
    "precoDeCentavos": null,
    "fonte": "loja",
-   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
+   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
   "primeiraData": "2024-02-11T09:37:57Z",
-  "veredito": "O último preço está 54% acima da média; o menor já visto foi R$ 4.119,16."
+  "veredito": "O último preço está 53% acima da média; o menor já visto foi R$ 4.119,16."
  }
 }

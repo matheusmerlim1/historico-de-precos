@@ -6,7 +6,7 @@
  },
  "titulo": "Celular Samsung Galaxy S25 Ultra 5G, 256GB, 12GB RAM, Câmera Quádrupla de 200+50+10+50, Tela Grande de 6.9\", Titânio Azul",
  "criadoEm": "2026-11-14T16:42:03.695Z",
- "atualizadoEm": "2026-12-19T15:03:30.754Z",
+ "atualizadoEm": "2026-12-20T15:18:37.438Z",
  "copiasLidas": [
   "20250218214447",
   "20250716171527",
@@ -1241,10 +1241,40 @@
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
    "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-20T15:18:39.151Z",
+   "precoCentavos": 589860,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0DSY93451"
+  },
+  {
+   "data": "2026-12-20T15:18:39.675Z",
+   "precoCentavos": 569900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
+  },
+  {
+   "data": "2026-12-20T15:18:39.675Z",
+   "precoCentavos": 589860,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
+   "loja": "KaBuM!"
+  },
+  {
+   "data": "2026-12-20T15:18:39.675Z",
+   "precoCentavos": 589900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb",
+   "loja": "Magazine Luiza"
   }
  ],
  "resumo": {
-  "quantidade": 78,
+  "quantidade": 80,
   "menor": {
    "data": "2026-12-05T18:09:00.273Z",
    "precoCentavos": 455886,
@@ -1259,15 +1289,15 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20250207082746/https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
   },
-  "mediaCentavos": 600033,
+  "mediaCentavos": 599529,
   "atual": {
-   "data": "2026-12-19T15:03:31.731Z",
+   "data": "2026-12-20T15:18:39.675Z",
    "precoCentavos": 569900,
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/celular-samsung-galaxy-s25-ultra-5g-256gb-12-gb"
   },
   "primeiraData": "2025-02-07T08:27:46Z",
-  "veredito": "O último preço está 5% abaixo da média e 25% acima do menor já visto (R$ 4.558,86)."
+  "veredito": "O último preço está perto da média; o menor já visto foi R$ 4.558,86."
  }
 }
