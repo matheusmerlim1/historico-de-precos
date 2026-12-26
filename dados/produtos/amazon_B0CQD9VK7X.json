@@ -6,7 +6,7 @@
  },
  "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
  "criadoEm": "2026-11-14T16:35:08.592Z",
- "atualizadoEm": "2026-12-25T16:40:16.317Z",
+ "atualizadoEm": "2026-12-26T15:44:48.368Z",
  "copiasLidas": [
   "20240211093757",
   "20240623131728",
@@ -109,7 +109,7 @@
   "20260909083034",
   "20261004180129"
  ],
- "copiasRestantes": 0,
+ "copiasRestantes": 10,
  "comparador": {
   "nome": "Celular Samsung Galaxy S24 Ultra 5G 256GB 12 GB",
   "url": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
@@ -1909,10 +1909,24 @@
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla",
    "loja": "Magazine Luiza"
+  },
+  {
+   "data": "2026-12-26T15:44:50.302Z",
+   "precoCentavos": 999900,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+  },
+  {
+   "data": "2026-12-26T15:44:51.011Z",
+   "precoCentavos": 482551,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
   }
  ],
  "resumo": {
-  "quantidade": 129,
+  "quantidade": 131,
   "menor": {
    "data": "2026-07-19T06:42:40Z",
    "precoCentavos": 411916,
@@ -1927,13 +1941,13 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20240211093757/https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
-  "mediaCentavos": 601373,
+  "mediaCentavos": 603508,
   "atual": {
-   "data": "2026-12-25T16:40:17.932Z",
+   "data": "2026-12-26T15:44:51.011Z",
    "precoCentavos": 482551,
    "precoDeCentavos": null,
    "fonte": "loja",
-   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
   },
   "primeiraData": "2024-02-11T09:37:57Z",
   "veredito": "O último preço está 20% abaixo da média e 17% acima do menor já visto (R$ 4.119,16)."
