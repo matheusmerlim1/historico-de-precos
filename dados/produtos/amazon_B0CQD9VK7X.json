@@ -6,7 +6,7 @@
  },
  "titulo": "Smartphone Samsung Galaxy S24 Ultra, Galaxy AI, Selfie de 12MP, Tela de 6.8\" 1-120Hz, 256GB, 12GB RAM - Titânio Preto",
  "criadoEm": "2026-11-14T16:35:08.592Z",
- "atualizadoEm": "2026-12-31T17:19:36.855Z",
+ "atualizadoEm": "2027-01-01T17:34:23.583Z",
  "copiasLidas": [
   "20240211093757",
   "20240623131728",
@@ -1972,10 +1972,24 @@
    "precoDeCentavos": null,
    "fonte": "loja",
    "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
+  },
+  {
+   "data": "2027-01-01T17:34:25.307Z",
+   "precoCentavos": 759989,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.amazon.com.br/dp/B0CQD9VK7X"
+  },
+  {
+   "data": "2027-01-01T17:34:25.833Z",
+   "precoCentavos": 799988,
+   "precoDeCentavos": null,
+   "fonte": "loja",
+   "link": "https://www.buscape.com.br/celular/smartphone-samsung-galaxy-s24-ultra-5g-256gb-camera-quadrupla"
   }
  ],
  "resumo": {
-  "quantidade": 138,
+  "quantidade": 140,
   "menor": {
    "data": "2026-07-19T06:42:40Z",
    "precoCentavos": 411916,
@@ -1990,9 +2004,9 @@
    "fonte": "arquivo",
    "link": "https://web.archive.org/web/20240211093757/https://www.amazon.com.br/dp/B0CQD9VK7X"
   },
-  "mediaCentavos": 614343,
+  "mediaCentavos": 616710,
   "atual": {
-   "data": "2026-12-31T17:19:37.582Z",
+   "data": "2027-01-01T17:34:25.833Z",
    "precoCentavos": 799988,
    "precoDeCentavos": null,
    "fonte": "loja",
